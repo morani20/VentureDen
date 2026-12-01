@@ -1,4 +1,4 @@
-# Contributing to VentureDen
+# Contributing to Mohamed Rani
 
 Thanks for your interest in contributing! Here's how to get started.
 

@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "VentureDen",
-    short_name: "VentureDen",
+    name: "Mohamed Rani",
+    short_name: "Mohamed Rani",
     start_url: "/",
     display: "standalone",
     orientation: "portrait-primary",

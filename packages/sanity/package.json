@@ -27,6 +27,7 @@
     "./client": "./src/client.ts",
     "./query": "./src/query.ts",
     "./live": "./src/live.ts",
+    "./mock-data": "./src/mock-data.ts",
     "./image": "./src/image.ts",
     "./types": "./src/sanity.types.ts",
     "./write-client": "./src/write-client.ts"

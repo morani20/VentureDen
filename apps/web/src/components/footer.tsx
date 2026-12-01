@@ -16,7 +16,7 @@ export async function FooterServer() {
     <footer className="py-8">
       <Link href="/startup/create" className="block w-full">
         <div className="hidden h-64 md:block lg:h-80">
-          <TextHoverEffect text="VentureDen" />
+          <TextHoverEffect text="Mohamed Rani" />
         </div>
         <div className="h-44 md:hidden">
           <TextHoverEffect

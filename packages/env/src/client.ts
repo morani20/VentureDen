@@ -35,11 +35,13 @@ const env = createEnv({
         return `https://${url}`;
       }),
 
-    NEXT_PUBLIC_SANITY_PROJECT_ID: z.string().min(1),
-    NEXT_PUBLIC_SANITY_DATASET: z.string().min(1),
-    NEXT_PUBLIC_SANITY_API_VERSION: z.string().min(1),
-    NEXT_PUBLIC_SANITY_STUDIO_URL: z.url().min(1),
+    NEXT_PUBLIC_SANITY_PROJECT_ID: z.string().min(1).default("demo"),
+    NEXT_PUBLIC_SANITY_DATASET: z.string().min(1).default("production"),
+    NEXT_PUBLIC_SANITY_API_VERSION: z.string().min(1).default("2025-01-01"),
+    NEXT_PUBLIC_SANITY_STUDIO_URL: z.url().default("http://localhost:3333"),
   },
+
+  emptyStringAsUndefined: true,
 
   experimental__runtimeEnv: {
     NODE_ENV: process.env.NODE_ENV,

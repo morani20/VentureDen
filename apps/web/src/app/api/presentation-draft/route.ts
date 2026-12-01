@@ -1,7 +1,6 @@
-import { env } from "@workspace/env/server";
-import { client } from "@workspace/sanity/client";
-import { defineEnableDraftMode } from "next-sanity/draft-mode";
+import { NextResponse } from "next/server";
 
-export const { GET } = defineEnableDraftMode({
-  client: client.withConfig({ token: env.SANITY_API_READ_TOKEN }),
-});
+/** Sanity Presentation draft mode is not used in demo mode. */
+export function GET() {
+  return NextResponse.json({ error: "Not available in demo mode" }, { status: 404 });
+}

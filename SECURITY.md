@@ -2,7 +2,7 @@
 
 ## Reporting Vulnerabilities
 
-If you discover a security vulnerability in VentureDen, please report it responsibly by emailing the project maintainer rather than opening a public issue.
+If you discover a security vulnerability in Mohamed Rani, please report it responsibly by emailing the project maintainer at mohamedrani2005@gmail.com rather than opening a public issue.
 
 ## Scope
 

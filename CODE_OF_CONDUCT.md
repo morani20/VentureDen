@@ -2,7 +2,7 @@
 
 ## Our Commitment
 
-VentureDen is a portfolio project maintained by [Aayush Bharti](https://github.com/AayushBharti). Contributions, feedback, and discussions are welcome.
+Mohamed Rani is a portfolio project maintained by [Mohamed Rani](https://github.com/morani20). Contributions, feedback, and discussions are welcome.
 
 Please be respectful and constructive in all interactions — whether opening issues, submitting PRs, or participating in discussions.
 

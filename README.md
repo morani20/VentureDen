@@ -1,48 +1,48 @@
 <a name="readme-top"></a>
 
 <p align="center">
-  <img width="96" alt="VentureDen logo" src=".github/images/logo.png" />
+  <img width="96" alt="Mohamed Rani logo" src=".github/images/logo.png" />
 </p>
 
 <p align="center">
-  <h3 align="center">VentureDen</h3>
+  <h3 align="center">Mohamed Rani</h3>
   <p align="center">
     An AI-powered startup pitch platform where founders pitch ideas, get instant AI feedback, and connect with investors
     <br />
-    <a href="https://venture-den.aayushbharti.in"><strong>Try it live »</strong></a>
+    <a href="https://morani-ventureden.netlify.app"><strong>Try it live »</strong></a>
     <br />
     <br />
-    <a href="https://venture-den.aayushbharti.in">Website</a>
+    <a href="https://morani-ventureden.netlify.app">Website</a>
     &middot;
-    <a href="https://github.com/AayushBharti/VentureDen/issues">Issues</a>
+    <a href="https://github.com/morani20/VentureDen/issues">Issues</a>
     &middot;
-    <a href="https://github.com/AayushBharti/VentureDen/issues/new?labels=enhancement">Request Feature</a>
+    <a href="https://github.com/morani20/VentureDen/issues/new?labels=enhancement">Request Feature</a>
   </p>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AayushBharti">
-    <img src="https://custom-icon-badges.demolab.com/badge/made%20by%20-aayushbharti-556bf2?logo=github&logoColor=white&labelColor=101827" alt="Made by Aayush Bharti">
+  <a href="https://github.com/morani20">
+    <img src="https://custom-icon-badges.demolab.com/badge/made%20by%20-morani20-556bf2?logo=github&logoColor=white&labelColor=101827" alt="Made by Mohamed Rani">
   </a>
-  <a href="https://github.com/AayushBharti/VentureDen/stargazers">
-    <img src="https://img.shields.io/github/stars/AayushBharti/VentureDen?style=flat&logo=github" alt="GitHub Stars">
+  <a href="https://github.com/morani20/VentureDen/stargazers">
+    <img src="https://img.shields.io/github/stars/morani20/VentureDen?style=flat&logo=github" alt="GitHub Stars">
   </a>
-  <a href="https://github.com/AayushBharti/VentureDen/forks">
-    <img src="https://img.shields.io/github/forks/AayushBharti/VentureDen?style=flat" alt="GitHub Forks">
+  <a href="https://github.com/morani20/VentureDen/forks">
+    <img src="https://img.shields.io/github/forks/morani20/VentureDen?style=flat" alt="GitHub Forks">
   </a>
-  <a href="https://github.com/AayushBharti/VentureDen/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/AayushBharti/VentureDen?color=dddddd&labelColor=000000" alt="License">
+  <a href="https://github.com/morani20/VentureDen/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/morani20/VentureDen?color=dddddd&labelColor=000000" alt="License">
   </a>
   <a href="https://www.typescriptlang.org/">
-    <img src="https://img.shields.io/github/languages/top/AayushBharti/VentureDen?&logoColor=%23007ACC&label=TypeScript" alt="Top Language">
+    <img src="https://img.shields.io/github/languages/top/morani20/VentureDen?&logoColor=%23007ACC&label=TypeScript" alt="Top Language">
   </a>
-  <a href="https://github.com/AayushBharti/VentureDen/commits/main">
-    <img src="https://img.shields.io/github/commit-activity/t/AayushBharti/VentureDen?style=flat&logo=github" alt="Commits">
+  <a href="https://github.com/morani20/VentureDen/commits/main">
+    <img src="https://img.shields.io/github/commit-activity/t/morani20/VentureDen?style=flat&logo=github" alt="Commits">
   </a>
-  <a href="https://github.com/AayushBharti/VentureDen/pulls">
-    <img src="https://img.shields.io/github/issues-pr/AayushBharti/VentureDen?color=brightgreen&label=PRs" alt="Pull Requests">
+  <a href="https://github.com/morani20/VentureDen/pulls">
+    <img src="https://img.shields.io/github/issues-pr/morani20/VentureDen?color=brightgreen&label=PRs" alt="Pull Requests">
   </a>
-  <img src="https://img.shields.io/github/deployments/AayushBharti/VentureDen/Production?logo=vercel&label=Website" alt="Deployment Status">
+  <img src="https://img.shields.io/github/deployments/morani20/VentureDen/Production?logo=vercel&label=Website" alt="Deployment Status">
 </p>
 
 <details>
@@ -67,13 +67,13 @@
 
 ## About
 
-**VentureDen** is an **AI-powered startup pitch platform** where early-stage founders submit pitches, receive instant **AI analysis powered by Google Gemini**, and connect with a community of investors and builders. Browse and search startup ideas, upvote the best ones, leave feedback in the comments, and build a public founder profile — all on a blazing-fast **Next.js 16 + Sanity CMS** stack.
+**Mohamed Rani** is an **AI-powered startup pitch platform** where early-stage founders submit pitches, receive instant **AI analysis powered by Google Gemini**, and connect with a community of investors and builders. Browse and search startup ideas, upvote the best ones, leave feedback in the comments, and build a public founder profile — all on a blazing-fast **Next.js 16 + Sanity CMS** stack.
 
-Every pitch is scored by AI across **clarity, market positioning, and uniqueness**, with actionable suggestions to sharpen the idea before it reaches investors. A fully editable, content-managed homepage and blog round out the experience, making VentureDen both a product and a complete, real-world reference for building a modern full-stack monorepo.
+Every pitch is scored by AI across **clarity, market positioning, and uniqueness**, with actionable suggestions to sharpen the idea before it reaches investors. A fully editable, content-managed homepage and blog round out the experience, making Mohamed Rani both a product and a complete, real-world reference for building a modern full-stack monorepo.
 
 ## 📸 Screenshots
 
-![VentureDen home page](.github/images/screen-home.webp)
+![Mohamed Rani home page](.github/images/screen-home.webp)
 
 ![Discover startup pitches](.github/images/screen-discover.webp)
 
@@ -98,7 +98,7 @@ Every pitch is scored by AI across **clarity, market positioning, and uniqueness
 
 ## 🛠 Tech Stack
 
-<details><summary><b>VentureDen</b> is built using the following technologies:</summary>
+<details><summary><b>Mohamed Rani</b> is built using the following technologies:</summary>
 
 - [TypeScript](https://www.typescriptlang.org/): Typed superset of JavaScript.
 - [Next.js](https://nextjs.org/) 16: React framework with App Router, React Compiler & Turbopack.
@@ -120,11 +120,11 @@ Every pitch is scored by AI across **clarity, market positioning, and uniqueness
 
 </details><br/>
 
-[![Technologies Used](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,ts,tailwind,sanity,shadcn,framer,turborepo,pnpm,biome,vercel&theme=dark&titles=true)](https://aayushbharti.in)
+[![Technologies Used](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,ts,tailwind,sanity,shadcn,framer,turborepo,pnpm,biome,vercel&theme=dark&titles=true)](https://github.com/morani20/VentureDen)
 
 ## 📂 Project Structure
 
-VentureDen is a **pnpm + Turborepo monorepo** with two apps and shared packages:
+Mohamed Rani is a **pnpm + Turborepo monorepo** with two apps and shared packages:
 
 ```text
 apps/
@@ -145,7 +145,7 @@ packages/
 
    ```bash
    git clone https://github.com/<your-username>/VentureDen.git
-   cd VentureDen
+   cd Mohamed Rani
    ```
 
 3. Install dependencies:
@@ -163,6 +163,18 @@ packages/
    ```
 
 6. Open the frontend at [http://localhost:3000](http://localhost:3000) and the Sanity Studio at [http://localhost:3333](http://localhost:3333).
+
+## 🧪 Demo mode (no API keys needed)
+
+This copy runs completely on built-in sample data, so it deploys to Netlify with **no environment variables**.
+
+- Pitches, categories, authors, comments and blog posts come from `packages/sanity/src/mock-data.ts`.
+- "Sign in" logs you in as the demo founder. No GitHub app is needed.
+- Saving is turned off: new pitches, comments and profile edits show a friendly message, and upvotes reset on reload.
+
+**Deploy on Netlify:** import the repo. `netlify.toml` already sets the build command and the Next.js plugin.
+
+To go back to a real backend later, restore the Sanity client in `packages/sanity/src/client.ts`, `live.ts` and `write-client.ts`, and put the keys listed below into your environment.
 
 ## 🔐 Environment Variables
 
@@ -224,7 +236,7 @@ pnpm type      # regenerate packages/sanity/src/sanity.types.ts
 
 ## 🔧 Contributing
 
-[![contributors](https://contrib.rocks/image?repo=AayushBharti/VentureDen)](https://github.com/AayushBharti/VentureDen/graphs/contributors)
+[![contributors](https://contrib.rocks/image?repo=morani20/VentureDen)](https://github.com/morani20/VentureDen/graphs/contributors)
 
 Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
@@ -239,16 +251,16 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) be
 
 ## 🚀 Follow Me
 
-[![Follow Me](https://img.shields.io/github/followers/aayushbharti?style=social&label=Github&maxAge=2592000)](https://github.com/aayushbharti "Follow Me")
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aayushbharti-blue?style=flat&logo=linkedin&logoColor=b0c0c0&labelColor=363D44)](https://www.linkedin.com/in/iaayushbharti)
-[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Ftwitter.com%2Fiaayushbharti)](https://twitter.com/intent/tweet?text=Check+out+VentureDen+-+an+AI-powered+startup+pitch+platform:&url=https%3A%2F%2Fgithub.com%2FAayushBharti%2FVentureDen "Tweet about this project")
+[![Follow Me](https://img.shields.io/github/followers/morani20?style=social&label=Github&maxAge=2592000)](https://github.com/morani20 "Follow Me")
+[![Instagram](https://img.shields.io/badge/Instagram-codee__map-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/codee_map/)
+[![Email](https://img.shields.io/badge/Email-mohamedrani2005%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mohamedrani2005@gmail.com)
 
 ## 📃 Deployment
 
 | Method                     | Description                              | Action                                                                                                                                               |
 | :------------------------- | :--------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **🔧 Manual Build**        | Create an optimized production build.    | `pnpm build`                                                                                                                                         |
-| **▲ Vercel (Recommended)** | Deploy instantly on the Vercel platform. | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAayushBharti%2FVentureDen) |
+| **▲ Vercel (Recommended)** | Deploy instantly on the Vercel platform. | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmorani20%2FVentureDen) |
 
 For more details, check the [Next.js deployment docs](https://nextjs.org/docs/deployment).
 
@@ -258,11 +270,11 @@ If you found this project useful, give it a star to help more people discover it
 
 ## 🌟 Star History
 
-<a href="https://star-history.com/#AayushBharti/VentureDen&Timeline">
+<a href="https://star-history.com/#morani20/VentureDen&Timeline">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=AayushBharti/VentureDen&type=Timeline&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=AayushBharti/VentureDen&type=Timeline" />
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=AayushBharti/VentureDen&type=Timeline" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=morani20/VentureDen&type=Timeline&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=morani20/VentureDen&type=Timeline" />
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=morani20/VentureDen&type=Timeline" />
 </picture>
 </a>
 

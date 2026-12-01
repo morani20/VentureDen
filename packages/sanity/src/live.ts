@@ -1,17 +1,23 @@
-import { env } from "@workspace/env/server";
-import { defineLive } from "next-sanity/live";
+import type { ClientReturn } from "@sanity/client";
 
-import { client } from "./client";
+import { mockQuery } from "./mock-data";
 
-/**
- * Use defineLive to enable automatic revalidation and refreshing of your fetched content
- * Learn more: https://github.com/sanity-io/next-sanity?tab=readme-ov-file#1-configure-definelive
- */
+// biome-ignore lint/suspicious/noExplicitAny: demo data is loosely typed
+type Any = any;
 
-export const { sanityFetch, SanityLive } = defineLive({
-  client,
-  // Required for showing draft content when the Sanity Presentation Tool is used, or to enable the Vercel Toolbar Edit Mode
-  serverToken: env.SANITY_API_READ_TOKEN,
-  // Required for stand-alone live previews, the token is only shared to the browser if it's a valid Next.js Draft Mode session
-  browserToken: env.SANITY_API_READ_TOKEN,
-});
+/** Demo replacement for next-sanity's `defineLive`: reads local data. */
+export async function sanityFetch<const Q extends string>({
+  query,
+  params,
+}: {
+  query: Q;
+  params?: Record<string, Any>;
+  [key: string]: Any;
+}): Promise<{ data: ClientReturn<Q, Any>; sourceMap: null; tags: string[] }> {
+  return { data: mockQuery(query, params ?? {}), sourceMap: null, tags: [] };
+}
+
+/** Nothing to subscribe to in demo mode. */
+export function SanityLive() {
+  return null;
+}

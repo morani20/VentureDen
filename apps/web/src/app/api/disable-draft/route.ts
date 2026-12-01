@@ -1,12 +1,6 @@
-import { draftMode } from "next/headers";
-import { redirect } from "next/navigation";
-import type { NextRequest } from "next/server";
+import { NextResponse } from "next/server";
 
-export async function GET(request: NextRequest) {
-  const params = new URLSearchParams(request.nextUrl.searchParams);
-  const redirectUrl = params.get("slug") || "/";
-
-  (await draftMode()).disable();
-  await new Promise((resolve) => setTimeout(resolve, 1000));
-  redirect(redirectUrl);
+/** Draft mode is not used in demo mode. */
+export function GET() {
+  return NextResponse.redirect(new URL("/", process.env.URL ?? "http://localhost:3000"));
 }

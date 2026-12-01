@@ -7,7 +7,6 @@ import { capitalize, getBaseUrl } from "@/utils";
 type SiteConfig = {
   title: string;
   description: string;
-  twitterHandle: string;
   keywords: string[];
 };
 
@@ -31,10 +30,9 @@ type OgImageParams = {
 
 // Default site configuration
 const siteConfig: SiteConfig = {
-  title: "VentureDen",
+  title: "Mohamed Rani",
   description:
     "The platform where founders pitch ideas, connect with investors, and turn bold visions into funded startups.",
-  twitterHandle: "@aayushbharti_",
   keywords: ["startup", "pitch", "venture capital", "founders", "investors"],
 };
 
@@ -139,7 +137,6 @@ export function getSEOMetadata(page: PageSeoData = {}): Metadata {
     twitter: {
       card: "summary_large_image",
       images: [ogImage],
-      creator: siteConfig.twitterHandle,
       title: defaultTitle,
       description: defaultDescription,
     },

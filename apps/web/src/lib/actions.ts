@@ -102,7 +102,7 @@ export async function createPitch(
 
     return { ok: true, id: doc._id };
   } catch {
-    return { ok: false, error: "Failed to submit pitch" };
+    return { ok: false, error: "Saving is turned off in this demo" };
   }
 }
 
@@ -154,7 +154,7 @@ export async function createComment(
 
     return { ok: true, id: doc._id };
   } catch {
-    return { ok: false, error: "Failed to post comment" };
+    return { ok: false, error: "Saving is turned off in this demo" };
   }
 }
 
@@ -191,7 +191,7 @@ export async function deleteComment(
     await writeClient.delete(commentId);
     return { ok: true };
   } catch {
-    return { ok: false, error: "Failed to delete comment" };
+    return { ok: false, error: "Saving is turned off in this demo" };
   }
 }
 
@@ -261,6 +261,6 @@ export async function updateProfile(
 
     return { ok: true };
   } catch {
-    return { ok: false, error: "Failed to update profile" };
+    return { ok: false, error: "Saving is turned off in this demo" };
   }
 }

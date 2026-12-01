@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 
 /**
- * VentureDen brand logo — "V" lettermark icon + wordmark.
+ * Brand logo — "M" lettermark icon + wordmark.
  */
 export function VentureLogo() {
   const [hovered, setHovered] = useState(false);
@@ -33,9 +33,9 @@ export function VentureLogo() {
           className="size-full p-1"
           aria-hidden="true"
         >
-          {/* V shape — brightens on hover */}
+          {/* M lettermark — brightens on hover */}
           <motion.path
-            d="M6 8l10 18L26 8"
+            d="M7 25V8l9 11 9-11v17"
             stroke="white"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -43,45 +43,9 @@ export function VentureLogo() {
             animate={
               hovered
                 ? { strokeWidth: 4.5, opacity: 1 }
-                : { strokeWidth: 4, opacity: 0.85 }
+                : { strokeWidth: 4, opacity: 0.9 }
             }
             transition={{ duration: 0.25, ease: "easeOut" }}
-          />
-          {/* Vertical line — rises up as rocket trail */}
-          <motion.path
-            d="M16 26V6"
-            stroke="white"
-            strokeLinecap="round"
-            animate={
-              hovered
-                ? { opacity: 1, y: -3, strokeWidth: 3.5 }
-                : { opacity: 0.35, y: 0, strokeWidth: 3 }
-            }
-            transition={{
-              type: "spring",
-              stiffness: 300,
-              damping: 12,
-              delay: 0.04,
-            }}
-          />
-          {/* Arrow chevron — launches upward */}
-          <motion.path
-            d="M11 11l5-5 5 5"
-            stroke="white"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            fill="none"
-            animate={
-              hovered
-                ? { opacity: 1, y: -5, strokeWidth: 3 }
-                : { opacity: 0.35, y: 0, strokeWidth: 2.5 }
-            }
-            transition={{
-              type: "spring",
-              stiffness: 350,
-              damping: 10,
-              delay: 0.08,
-            }}
           />
 
           {/* Spark — tiny dot shoots from arrow tip on hover */}
@@ -149,9 +113,9 @@ export function VentureLogo() {
 
       {/* Wordmark */}
       <span className="text-sm font-bold tracking-tight text-neutral-900 dark:text-white">
-        Venture
+        Mohamed{" "}
         <span className="bg-gradient-to-r from-pink-500 to-violet-500 bg-clip-text text-transparent">
-          Den
+          Rani
         </span>
       </span>
     </Link>

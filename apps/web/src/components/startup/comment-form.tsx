@@ -41,7 +41,7 @@ export function CommentForm({ startupId, onCommentAdded }: CommentFormProps) {
           </p>
           <button
             type="button"
-            onClick={() => signIn("github")}
+            onClick={() => signIn("demo")}
             className="inline-flex items-center gap-2 rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-neutral-800 dark:bg-white dark:text-neutral-900 dark:hover:bg-white/90"
           >
             <svg

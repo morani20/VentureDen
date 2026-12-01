@@ -3,6 +3,12 @@ import type { PortableTextBlock } from "next-sanity";
 import slugify from "slugify";
 
 export const getBaseUrl = () => {
+  // Netlify exposes the site's address as URL (the live site) at build and run time.
+  const netlifyUrl = process.env.URL ?? process.env.DEPLOY_PRIME_URL;
+  if (netlifyUrl) {
+    return netlifyUrl.startsWith("http") ? netlifyUrl : `https://${netlifyUrl}`;
+  }
+
   if (env.NEXT_PUBLIC_VERCEL_ENV === "production") {
     return env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL;
   }
@@ -11,7 +17,9 @@ export const getBaseUrl = () => {
     return env.NEXT_PUBLIC_VERCEL_URL;
   }
 
-  return "http://localhost:3000";
+  return process.env.NODE_ENV === "production"
+    ? "https://morani-ventureden.netlify.app"
+    : "http://localhost:3000";
 };
 
 export const isRelativeUrl = (url: string) =>

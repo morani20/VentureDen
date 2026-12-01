@@ -10,13 +10,15 @@ const env = createEnv({
   },
 
   server: {
-    SANITY_API_READ_TOKEN: z.string().min(1),
-    SANITY_API_WRITE_TOKEN: z.string().min(1),
-    AUTH_SECRET: z.string().min(1),
-    AUTH_GITHUB_ID: z.string().min(1),
-    AUTH_GITHUB_SECRET: z.string().min(1),
-    GEMINI_API_KEY: z.string().min(1),
+    SANITY_API_READ_TOKEN: z.string().min(1).default("demo"),
+    SANITY_API_WRITE_TOKEN: z.string().min(1).default("demo"),
+    AUTH_SECRET: z.string().min(1).default("demo-secret-change-me-in-production"),
+    AUTH_GITHUB_ID: z.string().min(1).default("demo"),
+    AUTH_GITHUB_SECRET: z.string().min(1).default("demo"),
+    GEMINI_API_KEY: z.string().min(1).default("demo"),
   },
+
+  emptyStringAsUndefined: true,
 
   experimental__runtimeEnv: {
     NODE_ENV: process.env.NODE_ENV,

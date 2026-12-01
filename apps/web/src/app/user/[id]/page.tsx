@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props) {
     title: author?.name ?? "User Profile",
     description:
       author?.bio ??
-      `View ${author?.name ?? "this founder"}'s startup pitches on VentureDen.`,
+      `View ${author?.name ?? "this founder"}'s startup pitches on Mohamed Rani.`,
     slug: `/user/${id}`,
   });
 }
